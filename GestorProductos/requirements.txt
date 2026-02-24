@@ -1,0 +1,3 @@
+pyodbc
+django-mssql-backend
+psycopg2-binary

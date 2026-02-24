@@ -1,0 +1,33 @@
+Instalamos Django en el entorno virtual (solo una vez)
+# pip install django
+
+Creamos el proyecto Django
+# django-admin startproject mi_proyecto
+
+Arrancamos el servidor Django
+# python manage.py runserver
+
+Creamos una aplicación Django, debemos tener una aplicación core que gestione
+el resto de aplicaciones
+# python manage.py startapp core
+
+Creamos la aplicación Productos, sera una gestión de Productos
+# python manage.py startapp productos
+
+Cuando hacemos cambios en el modelo de datos (models),
+con esta sentencia se generan unos archivos en 'migrations'
+con la ejecucion de los cambios
+# python manage.py makemigrations
+
+Ejecutamos los cambios en los archivos generados con la instrucción anterior.
+Se realizan cambios en la tabla de la BBDD asociada al modelo
+# python manage.py migrate
+
+Revisa e identifica errores en el proyecto
+# python manage.py check
+
+Crea un usuario super administrador para la sección de administrador
+# python manage.py createsuperuser
+
+Django puede generar el modelo automáticamente leyendo la BD.
+# python manage.py inspectdb Producto
